@@ -1,10 +1,10 @@
 # The Climate Cost of Urban Sprawl within the Exeter-Cranbrook Corridor
 
-This study examines how land surface temperature changed alongside new suburban development between Exeter and Cranbrook in Devon, South-West England. It was produced for the Environmental Remote Sensing module (GEOM180) of the MSc Geographical Information Science at the University of Exeter (April 2026).
+This study examined how land surface temperature changed alongside new suburban development between Exeter and Cranbrook in Devon, South-West England. It was produced for the Environmental Remote Sensing module (GEOM180) of the MSc Geographical Information Science at the University of Exeter (April 2026).
 
 ## Question
 
-Did land surface temperature rise more where new development replaced farmland than in established urban areas or in farmland, once elevation and slope are held comparable?
+Did land surface temperature rise more where new development replaced farmland than in established urban areas or in farmland, once elevation and slope were held comparable?
 
 ## Data
 
@@ -27,17 +27,17 @@ Did land surface temperature rise more where new development replaced farmland t
 
 ## Key findings
 
-- New development between 2018 and 2025 is concentrated in the east of the corridor, around Cranbrook.
-- Of the 2,872 sprawl pixels, 52.8% stand 2 m or higher, with a median height of 2.38 m, consistent with low-rise housing. The rest are likely to be new roads and driveways, or construction finished after the 2022 LiDAR flights.
-- The median land surface temperature rose by about 4°C in Cranbrook, against about 2.8°C in Exeter's centre and about 1.8°C in farmland. The larger rise is consistent with new impervious surfaces adding to surface heating, but this design cannot rule out other local causes.
-- The largest local increases, approaching 10°C, cluster around the new housing and the connecting roads.
-- Land surface temperature tends to fall with distance from Exeter's centre, but the relationship is weak and the points are widely scattered, so it explains little of the variation.
+- New development between 2018 and 2025 was concentrated in the east of the corridor, around Cranbrook.
+- Of the 2,872 sprawl pixels, 52.8% stood 2 m or higher, with a median height of 2.38 m, consistent with low-rise housing. The rest were likely to be new roads and driveways, or construction finished after the 2022 LiDAR flights.
+- The median land surface temperature rose by about 4°C in Cranbrook, against about 2.8°C in Exeter's centre and about 1.8°C in farmland. The larger rise was consistent with new impervious surfaces adding to surface heating, but the design could not rule out other local causes.
+- On the map of change in median land surface temperature between the two epochs, the largest increases at individual 30 m pixels, close to 10°C, appeared in and around the new Cranbrook housing and along the main roads connecting it. These are single-pixel values, not area averages.
+- Land surface temperature tended to fall with distance from Exeter's centre, but the relationship was weak and the points were widely scattered, so it explained little of the variation.
 
 ## Limitations
 
 - Land surface temperature is the temperature of the ground and roofs seen from above, not the air temperature people experience.
-- The 30 m thermal pixels average out street-level extremes.
-- The 2022 LiDAR does not cover the 2023 to 2025 building phases, and flat surfaces such as roads cannot pass a height test.
+- The 30 m thermal pixels averaged out street-level extremes.
+- The 2022 LiDAR did not cover the 2023 to 2025 building phases, and flat surfaces such as roads could not pass a height test.
 - Dynamic World is a machine-learning product and carries its own classification uncertainty.
 
 **Data Download Instructions**
