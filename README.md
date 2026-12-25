@@ -42,9 +42,14 @@ Did land surface temperature rise more where new development replaced farmland t
 
 **Data Download Instructions**
 
-Due to file size limits, two high-resolution geospatial datasets required to run Script 2 are hosted externally. 
+Because of their size, the two LiDAR rasters required to run Script 2 are archived on Zenodo:
 
-Please [download the raw datasets (Exeter_Cranbrook_DSM_1m.tif and Exeter_Cranbrook_DTM_1m.tif) here](https://1drv.ms/f/c/e3728fa2676589e0/IgBrFByM0gMrQJ1YtDG72NKJAbRauchZOFmX3Y6dPIc24yo?e=qSYJRS).
+- `Exeter_Cranbrook_DSM_1m.tif`
+- `Exeter_Cranbrook_DTM_1m.tif`
+
+Download them from https://doi.org/10.5281/zenodo.25633112
+
+They were cut from the Environment Agency National LiDAR Programme 2022 composites and are shared under the Open Government Licence v3.0.
 
 ---
 
