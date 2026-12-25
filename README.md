@@ -49,7 +49,7 @@ Because of their size, the two LiDAR rasters required to run Script 2 are archiv
 
 Download them from https://doi.org/10.5281/zenodo.25633112
 
-They were cut from the Environment Agency National LiDAR Programme 2022 composites and are shared under the Open Government Licence v3.0.
+Both rasters were downloaded from the Environment Agency National LiDAR Programme 2022 composites, using the study area boundary (`Study_Area_Boundary_WGS84.geojson`) to select the area. They are shared under the Open Government Licence v3.0.
 
 ---
 
