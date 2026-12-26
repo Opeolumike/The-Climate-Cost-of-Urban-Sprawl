@@ -1,6 +1,6 @@
 # The Climate Cost of Urban Sprawl within the Exeter-Cranbrook Corridor
 
-This study examined how land surface temperature changed alongside new suburban development between Exeter and Cranbrook in Devon, South-West England. It was produced for the Environmental Remote Sensing module (GEOM180) of the MSc Geographical Information Science at the University of Exeter (April 2026).
+This study examined how land surface temperature changed alongside new suburban development between Exeter and Cranbrook in Devon, South-West England.
 
 ## Question
 
